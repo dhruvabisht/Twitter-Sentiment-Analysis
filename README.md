@@ -71,7 +71,7 @@ Then we have made a few graphs and charts to represent the percentage of positiv
 
 
 ## Contributors
-- Dhruva bisht <dhruvabisht.18@gmail.com>
+- Dhruva bisht
 
 ## License & copyright
 © Dhruva Bisht 2022
